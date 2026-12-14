@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hola, soy Álvaro Gámez
 
-<!--
-**alvarogamez28/alvarogamez28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior pentester en Sevilla. Me centro en el pentesting web y vengo también del lado defensivo, donde automaticé tareas de SOC con Python.
 
-Here are some ideas to get you started:
+- Actualmente preparando la **eJPT v2**
+- Experiencia en auditorías de seguridad web y de servidores VPS, revisión de sitios WordPress y limpieza de infecciones
+- Máster en Ciberseguridad (Grupo Atrium, 2025–2026)
+- Disponible para un puesto junior en pentesting o SOC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Herramientas y lenguajes
+**Seguridad:** Nmap, Metasploit, Wireshark
+**Lenguajes:** Python, JavaScript, Java
+**Sistemas:** Linux, Windows, WordPress
+
+### Certificaciones
+- eJPT v2 (INE Security), en preparación
+- ISO 27001 Foundation Professional
+- CCNA: Switching, Routing, and Wireless Essentials
+- CyberOps Associate
+- AWS Academy Cloud Foundations
+
+### Dónde encontrarme
+[Portfolio](https://alvarogamez28.github.io) · [LinkedIn](https://www.linkedin.com/in/%C3%A1lvaro-g%C3%A1mez) · [TryHackMe](https://tryhackme.com/p/alvarohack28) · [Hack The Box](https://app.hackthebox.com/profile/1537790)
